@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Сдать лабораторную работу",
+    "description": "",
+    "due_date": "2026-04-16",
+    "priority": 3,
+    "category": "Учеба",
+    "created_at": "2026-04-16 13:41:42",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Подготовиться к экзамену",
+    "description": "Повторить темы 1-5",
+    "due_date": "2026-04-18",
+    "priority": 3,
+    "category": "Учеба",
+    "created_at": "2026-04-16 13:41:42",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Купить учебник",
+    "description": "",
+    "due_date": "2026-04-21",
+    "priority": 2,
+    "category": "Личное",
+    "created_at": "2026-04-16 13:41:42",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Записаться на консультацию",
+    "description": "",
+    "due_date": "2026-04-23",
+    "priority": 1,
+    "category": "Работа",
+    "created_at": "2026-04-16 13:41:42",
+    "completed": false
+  },
+  {
+    "id": 5,
+    "title": "Сделать презентацию",
+    "description": "Просроченная задача",
+    "due_date": "2026-04-15",
+    "priority": 2,
+    "category": "Работа",
+    "created_at": "2026-04-16 13:41:42",
+    "completed": false
+  },
+  {
+    "id": 6,
+    "title": "Пробежка",
+    "description": "",
+    "due_date": "2026-04-17",
+    "priority": 2,
+    "category": "Спорт",
+    "created_at": "2026-04-16 13:41:42",
+    "completed": false
+  }
+]
